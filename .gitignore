@@ -1,0 +1,13 @@
+node_modules
+dist
+site
+storybook-static
+test-results
+playwright-report
+*.tgz
+.DS_Store
+*.log
+test-site
+examples/basic/node_modules
+examples/basic/dist
+examples/basic/package-lock.json

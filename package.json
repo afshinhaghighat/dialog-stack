@@ -1,0 +1,108 @@
+{
+  "name": "@afshinhaghighat/dialog-stack",
+  "version": "0.1.0",
+  "description": "Nested modals and drawers for React on top of native <dialog>: one Escape closes one layer, and focus always returns to the right place.",
+  "keywords": [
+    "react",
+    "dialog",
+    "modal",
+    "drawer",
+    "nested",
+    "stack",
+    "focus",
+    "focus-management",
+    "accessibility",
+    "a11y",
+    "native-dialog"
+  ],
+  "homepage": "https://afshinhaghighat.github.io/dialog-stack/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/dialog-stack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afshinhaghighat/dialog-stack/issues"
+  },
+  "author": "Afshin Haghighatnia <afshin.hagigat@gmail.com> (https://afshin.dev)",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./core": {
+      "import": {
+        "types": "./dist/core.d.ts",
+        "default": "./dist/core.js"
+      },
+      "require": {
+        "types": "./dist/core.d.cts",
+        "default": "./dist/core.cjs"
+      }
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup && cp src/styles.css dist/styles.css",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "smoke": "node scripts/smoke.mjs",
+    "demo:dev": "vite --config demo/vite.config.ts",
+    "demo:build": "vite build --config demo/vite.config.ts",
+    "storybook": "storybook dev -p 6006",
+    "storybook:build": "storybook build -o site/storybook --quiet",
+    "site:build": "rm -rf site && npm run demo:build && npm run storybook:build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "check": "npm run typecheck && npm test && npm run build && npm run smoke"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@storybook/react-vite": "^11.0.2",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
