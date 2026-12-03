@@ -1,0 +1,77 @@
+/*
+ * dialog-stack — optional default styles.
+ * import '@afshinhaghighat/dialog-stack/styles.css';
+ *
+ * Everything is driven by data attributes so you can restyle freely:
+ *   [data-dialog-stack]            the <dialog> element
+ *   [data-dialog-stack-content]    the inner content wrapper
+ *   [data-variant="modal|drawer"]  [data-placement="left|right|top|bottom"]
+ * Tune with custom properties on :root or any ancestor.
+ */
+:root {
+  --ds-backdrop: rgb(15 23 42 / 0.45);
+  --ds-surface: #ffffff;
+  --ds-text: inherit;
+  --ds-radius: 14px;
+  --ds-shadow: 0 24px 64px -12px rgb(15 23 42 / 0.35);
+  --ds-padding: 1.5rem;
+  --ds-modal-width: min(32rem, calc(100vw - 2rem));
+  --ds-drawer-size: min(26rem, 100vw);
+  --ds-duration: 180ms;
+}
+
+[data-dialog-stack] {
+  padding: 0;
+  border: 0;
+  color: var(--ds-text);
+  background: transparent;
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+}
+
+[data-dialog-stack]::backdrop {
+  background: var(--ds-backdrop);
+}
+
+[data-dialog-stack] > [data-dialog-stack-content] {
+  box-sizing: border-box;
+  background: var(--ds-surface);
+  box-shadow: var(--ds-shadow);
+  padding: var(--ds-padding);
+  overflow: auto;
+}
+
+[data-dialog-stack][data-variant='modal'] > [data-dialog-stack-content] {
+  width: var(--ds-modal-width);
+  max-height: calc(100dvh - 2rem);
+  border-radius: var(--ds-radius);
+}
+
+[data-dialog-stack][data-variant='drawer'] {
+  margin: 0;
+  position: fixed;
+}
+[data-dialog-stack][data-variant='drawer'] > [data-dialog-stack-content] {
+  height: 100%;
+  width: 100%;
+}
+[data-dialog-stack][data-placement='right'] { inset: 0 0 0 auto; width: var(--ds-drawer-size); height: 100dvh; }
+[data-dialog-stack][data-placement='left'] { inset: 0 auto 0 0; width: var(--ds-drawer-size); height: 100dvh; }
+[data-dialog-stack][data-placement='top'] { inset: 0 0 auto 0; width: 100vw; height: auto; max-height: 80dvh; }
+[data-dialog-stack][data-placement='bottom'] { inset: auto 0 0 0; width: 100vw; height: auto; max-height: 80dvh; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-dialog-stack][open] > [data-dialog-stack-content] {
+    animation: ds-pop var(--ds-duration) ease-out;
+  }
+  [data-dialog-stack][data-placement='right'][open] > [data-dialog-stack-content] { animation-name: ds-from-right; }
+  [data-dialog-stack][data-placement='left'][open] > [data-dialog-stack-content] { animation-name: ds-from-left; }
+  [data-dialog-stack][data-placement='bottom'][open] > [data-dialog-stack-content] { animation-name: ds-from-bottom; }
+  [data-dialog-stack][data-placement='top'][open] > [data-dialog-stack-content] { animation-name: ds-from-top; }
+}
+@keyframes ds-pop { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
+@keyframes ds-from-right { from { transform: translateX(100%); } }
+@keyframes ds-from-left { from { transform: translateX(-100%); } }
+@keyframes ds-from-bottom { from { transform: translateY(100%); } }
+@keyframes ds-from-top { from { transform: translateY(-100%); } }
