@@ -109,7 +109,7 @@ kbd {
 /* ---------- hero ---------- */
 .hero {
   max-width: 76rem; margin: 0 auto; padding: 3rem 1rem 4rem;
-  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center;
+  display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 2.5rem; align-items: center;
 }
 @media (max-width: 900px) { .hero { grid-template-columns: minmax(0, 1fr); padding-top: 1.5rem; } }
 .hero > * { min-width: 0; }
@@ -117,14 +117,14 @@ kbd {
 .eyebrow { font-family: var(--label); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); margin: 0 0 0.9rem; font-weight: 600; }
 h1 {
   font-family: var(--serif); font-weight: 600;
-  font-size: clamp(2.2rem, 4.6vw, 3.55rem); line-height: 1.02; letter-spacing: -0.025em; margin: 0 0 1.25rem;
+  font-size: clamp(2.1rem, 4.2vw, 3.2rem); line-height: 1.02; letter-spacing: -0.025em; margin: 0 0 1.25rem;
 }
 h1 em { font-style: italic; color: var(--accent); font-weight: 500; }
 .lede { font-size: 1.12rem; color: var(--ink-2); max-width: 40rem; margin: 0 0 1.75rem; }
 .hero-actions { display: flex; gap: 0.9rem; flex-wrap: wrap; align-items: center; }
 .install {
   display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%;
-  font: 500 0.92rem var(--label); background: var(--code-bg); color: var(--code-fg);
+  font: 500 0.92rem var(--mono); background: var(--code-bg); color: var(--code-fg);
   border: 0; border-radius: 14px; padding: 0.85rem 0.9rem 0.85rem 1.1rem; cursor: pointer;
   box-shadow: 5px 5px 0 var(--accent); overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
 }
@@ -208,7 +208,7 @@ main { max-width: 76rem; margin: 0 auto; padding: 0 1rem 3rem; outline: none; }
 .feature { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 1.1rem 1.2rem; }
 .feature h3 { margin: 0.6rem 0 0.25rem; font-size: 1rem; }
 .feature p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-.feature-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); color: var(--accent); font: 700 1.05rem var(--label); border: 1.5px solid var(--ink); }
+.feature-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--accent-soft); color: var(--accent); font: 700 1.05rem var(--mono); border: 1.5px solid var(--ink); }
 .feature:nth-child(2n) .feature-icon { background: var(--teal-soft); color: var(--teal); }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 1.25rem; }
@@ -363,3 +363,4 @@ figure .code { max-height: none; flex: 1; }
 .steps b { color: var(--ink); }
 .api-grid > *, .api-side > *, figure, .card { min-width: 0; }
 .hero { overflow-x: clip; }
+h1 em { white-space: nowrap; }
