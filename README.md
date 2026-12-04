@@ -5,10 +5,9 @@
 **Nested modals and drawers for React, built on native `<dialog>`.**
 One Escape closes one layer, and focus always finds its way home.
 
-[![npm](https://img.shields.io/npm/v/@afshinhaghighat/dialog-stack?color=e2553f)](https://www.npmjs.com/package/@afshinhaghighat/dialog-stack)
-[![bundle size](https://img.shields.io/bundlejs/size/@afshinhaghighat/dialog-stack?color=1f6f6b)](https://bundlejs.com/?q=@afshinhaghighat/dialog-stack)
 [![CI](https://github.com/afshinhaghighat/dialog-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/dialog-stack/actions/workflows/ci.yml)
-[![license](https://img.shields.io/badge/license-MIT-1f1b16)](./LICENSE)
+[![license](https://img.shields.io/github/license/afshinhaghighat/dialog-stack?color=1f6f6b)](./LICENSE)
+[![demo](https://img.shields.io/badge/demo-live-e2553f)](https://afshinhaghighat.github.io/dialog-stack/)
 
 [**Live demo**](https://afshinhaghighat.github.io/dialog-stack/) ·
 [Storybook](https://afshinhaghighat.github.io/dialog-stack/storybook/) ·
