@@ -1,23 +1,23 @@
-/* dialog-stack demo — "paper stack" theme */
+/* dialog-stack demo — "ultraviolet layers" theme */
 :root {
-  --paper: #fbf7ef;
-  --paper-2: #f4eddf;
-  --paper-3: #f3d9a4;
-  --card: #fffdf8;
-  --ink: #1f1b16;
-  --ink-2: #4a4339;
-  --muted: #6e6557;
-  --line: #e5dccb;
-  --accent: #e2553f;
+  --paper: #faf9ff;
+  --paper-2: #f1eefd;
+  --paper-3: #ddd6fe;
+  --card: #ffffff;
+  --ink: #1b1533;
+  --ink-2: #443b63;
+  --muted: #625a80;
+  --line: #e3def4;
+  --accent: #6d28d9;
   --accent-ink: #ffffff;
-  --accent-soft: #fde5dd;
-  --teal: #1f6f6b;
-  --teal-soft: #d8ece9;
-  --danger: #c43d2b;
-  --code-bg: #1f1b16;
-  --code-fg: #f4eddf;
-  --chip: #efe6d4;
-  --shadow: 0 1px 0 var(--line), 0 18px 40px -24px rgb(60 40 10 / 0.35);
+  --accent-soft: #ede9fe;
+  --teal: #0f766e;
+  --teal-soft: #d7f3ee;
+  --danger: #c0264a;
+  --code-bg: #17112c;
+  --code-fg: #ece8ff;
+  --chip: #efebfd;
+  --shadow: 0 1px 0 var(--line), 0 18px 40px -24px rgb(45 20 110 / 0.3);
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   /* code samples use the system monospace font; no extra web font is loaded */
@@ -26,7 +26,7 @@
 
   /* library tokens */
   --ds-surface: var(--card);
-  --ds-backdrop: rgb(31 27 22 / 0.42);
+  --ds-backdrop: rgb(27 21 51 / 0.45);
   --ds-radius: 20px;
   --ds-padding: 1.6rem;
   --ds-shadow: 0 0 0 1.5px var(--ink), 8px 8px 0 0 var(--ink);
@@ -36,27 +36,27 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #16130f;
-    --paper-2: #1d1914;
-    --paper-3: #5a4626;
-    --card: #221d17;
-    --ink: #f4eddf;
-    --ink-2: #d9cfbd;
-    --muted: #a99f8e;
-    --line: #3a3229;
-    --accent: #ff7a5c;
-    --accent-ink: #1f1b16;
-    --accent-soft: #3d231c;
-    --teal: #6cc7bd;
-    --teal-soft: #17302d;
-    --danger: #ff7a5c;
-    --code-bg: #0e0c09;
-    --code-fg: #efe6d4;
-    --chip: #2e271f;
+    --paper: #0f0b1f;
+    --paper-2: #171130;
+    --paper-3: #3a2a72;
+    --card: #1b1535;
+    --ink: #f2eeff;
+    --ink-2: #d5cdf3;
+    --muted: #a89fca;
+    --line: #312856;
+    --accent: #c4b5fd;
+    --accent-ink: #1b1033;
+    --accent-soft: #2c2059;
+    --teal: #5eead4;
+    --teal-soft: #0f2f30;
+    --danger: #fb7185;
+    --code-bg: #0a0717;
+    --code-fg: #e9e4ff;
+    --chip: #261e4a;
     --shadow: 0 1px 0 var(--line), 0 18px 40px -24px rgb(0 0 0 / 0.7);
     --ds-backdrop: rgb(0 0 0 / 0.6);
-    --ds-shadow: 0 0 0 1.5px var(--line), 8px 8px 0 0 #000;
-    --hard: #000;
+    --ds-shadow: 0 0 0 1.5px var(--line), 8px 8px 0 0 #05030d;
+    --hard: #05030d;
     color-scheme: dark;
   }
 }
@@ -246,7 +246,7 @@ main { max-width: 76rem; margin: 0 auto; padding: 0 1rem 3rem; outline: none; }
 .people { list-style: none; margin: 0; padding: 0; }
 .people li { display: flex; align-items: center; gap: 0.7rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
 .people li:last-child { border-bottom: 0; }
-.avatar { --h: 20; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font: 700 0.72rem var(--sans); background: hsl(var(--h) 75% 85%); color: hsl(var(--h) 60% 25%); border: 1.5px solid var(--ink); flex: none; }
+.avatar { --h: 265; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font: 700 0.72rem var(--sans); background: hsl(var(--h) 75% 85%); color: hsl(var(--h) 60% 25%); border: 1.5px solid var(--ink); flex: none; }
 .person { flex: 1; display: grid; font-weight: 500; font-size: 0.92rem; line-height: 1.25; }
 .person small { color: var(--muted); font-weight: 400; font-size: 0.78rem; }
 .chip-row { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.9rem; min-height: 1.8rem; }
