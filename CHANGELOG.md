@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Demo: refreshed color palette and typography (violet and lilac with DM Sans).
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
