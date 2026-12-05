@@ -6,8 +6,8 @@
 One Escape closes one layer, and focus always finds its way home.
 
 [![CI](https://github.com/afshinhaghighat/dialog-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/dialog-stack/actions/workflows/ci.yml)
-[![license](https://img.shields.io/github/license/afshinhaghighat/dialog-stack?color=1f6f6b)](./LICENSE)
-[![demo](https://img.shields.io/badge/demo-live-e2553f)](https://afshinhaghighat.github.io/dialog-stack/)
+[![license](https://img.shields.io/github/license/afshinhaghighat/dialog-stack?color=6d28d9)](./LICENSE)
+[![demo](https://img.shields.io/badge/demo-live-6d28d9)](https://afshinhaghighat.github.io/dialog-stack/)
 
 [**Live demo**](https://afshinhaghighat.github.io/dialog-stack/) ·
 [Storybook](https://afshinhaghighat.github.io/dialog-stack/storybook/) ·
