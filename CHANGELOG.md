@@ -9,6 +9,7 @@ All notable changes to this project are documented here. The format follows
 ### Changed
 
 - Demo: refreshed color palette and typography (violet and lilac with DM Sans).
+- Demo: icons now come from Lucide.
 
 ## [0.1.0] - 2026-12-03
 

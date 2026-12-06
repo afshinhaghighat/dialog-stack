@@ -15,7 +15,7 @@ One Escape closes one layer, and focus always finds its way home.
 [Focus lifecycle](./docs/focus-lifecycle.md) ·
 [Dismissal matrix](./docs/dismissal-matrix.md)
 
-<a href="https://afshinhaghighat.github.io/dialog-stack/"><img src="./docs/assets/demo-hero-v2.png" alt="dialog-stack demo page: 'Layers that close one at a time. Focus that finds its way home.'" width="860" /></a>
+<a href="https://afshinhaghighat.github.io/dialog-stack/"><img src="./docs/assets/demo-hero-v3.png" alt="dialog-stack demo page: 'Layers that close one at a time. Focus that finds its way home.'" width="860" /></a>
 
 </div>
 
@@ -98,7 +98,7 @@ function ProjectSettings() {
 3. Press <kbd>Esc</kbd>. Only the confirmation closes, and focus lands on **Delete project…** inside the drawer.
 4. Press <kbd>Esc</kbd> again. The drawer closes, and focus lands on **Edit project**.
 
-<img src="./docs/assets/demo-nested-v2.png" alt="A confirmation dialog on top of an edit drawer, with the live stack panel showing two layers and their openers" width="860" />
+<img src="./docs/assets/demo-nested-v3.png" alt="A confirmation dialog on top of an edit drawer, with the live stack panel showing two layers and their openers" width="860" />
 
 ## When the opener disappears
 
@@ -245,6 +245,10 @@ Set `ALL_BROWSERS=1` to also run the browser tests in Firefox and WebKit (`npx p
 ## Contributing
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md). Changes are recorded in [CHANGELOG.md](./CHANGELOG.md).
+
+## Credits
+
+The demo uses [Lucide](https://lucide.dev) icons (ISC license). The library itself ships no icons.
 
 ## License
 

@@ -106,7 +106,7 @@ export function App() {
         <Logo />
         <p>
           MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>Source</a> · <a href={DOCS}>Docs</a> ·{' '}
-          <a href={`${REPO}/blob/main/CHANGELOG.md`}>Changelog</a>
+          <a href={`${REPO}/blob/main/CHANGELOG.md`}>Changelog</a> · Icons by <a href="https://lucide.dev">Lucide</a>
         </p>
       </footer>
 
