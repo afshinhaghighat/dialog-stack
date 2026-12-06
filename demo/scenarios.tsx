@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
+import { X } from 'lucide-react';
 import { Dialog, DialogClose, type DrawerPlacement, useDialogLayer, useDialogStack } from '../src';
 
 /* ------------------------------------------------------------------------ */
@@ -13,9 +14,7 @@ function Header({ id, title, kicker }: { id: string; title: string; kicker?: str
         <h2 id={id}>{title}</h2>
       </div>
       <DialogClose className="icon-btn" aria-label={`Close ${title}`}>
-        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
-          <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-        </svg>
+        <X size={18} aria-hidden="true" />
       </DialogClose>
     </header>
   );
@@ -264,9 +263,7 @@ export function RemovedTriggerInDrawer() {
             <h2 id="tags-title">Tags</h2>
           </div>
           <DialogClose className="icon-btn" aria-label="Close tags" data-testid="tags-close">
-            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
-              <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            </svg>
+            <X size={18} aria-hidden="true" />
           </DialogClose>
         </header>
         <p className="muted">
