@@ -1,4 +1,5 @@
 import { type ReactNode, useState } from 'react';
+import { Braces, Flag, Layers, Shield, SquareStack, Undo2, type LucideIcon } from 'lucide-react';
 import { DialogStackProvider, useDialogStack } from '../src';
 import {
   CustomTargets,
@@ -180,13 +181,13 @@ function Hero() {
   );
 }
 
-const FEATURES: Array<{ icon: string; title: string; text: string }> = [
-  { icon: '⎋', title: 'One Escape, one layer', text: 'Only the top layer hears Escape. A layer that refuses it swallows it.' },
-  { icon: '↩', title: 'Focus goes home', text: 'Each layer remembers its opener, even on Safari, and returns focus to it.' },
-  { icon: '⚑', title: 'Fallbacks that hold', text: 'Opener deleted, disabled or hidden? A documented chain picks the next best target.' },
-  { icon: '◐', title: 'Policies per layer', text: 'Escape and backdrop dismissal per dialog, live, with the reason passed to onClose.' },
-  { icon: '▢', title: 'Native <dialog>', text: 'showModal() gives you the top layer, inert background and focus trap for free.' },
-  { icon: '{}', title: 'Framework-agnostic core', text: 'React components on top of a tiny store you can use from any framework.' },
+const FEATURES: Array<{ icon: LucideIcon; title: string; text: string }> = [
+  { icon: Layers, title: 'One Escape, one layer', text: 'Only the top layer hears Escape. A layer that refuses it swallows it.' },
+  { icon: Undo2, title: 'Focus goes home', text: 'Each layer remembers its opener, even on Safari, and returns focus to it.' },
+  { icon: Flag, title: 'Fallbacks that hold', text: 'Opener deleted, disabled or hidden? A documented chain picks the next best target.' },
+  { icon: Shield, title: 'Policies per layer', text: 'Escape and backdrop dismissal per dialog, live, with the reason passed to onClose.' },
+  { icon: SquareStack, title: 'Native <dialog>', text: 'showModal() gives you the top layer, inert background and focus trap for free.' },
+  { icon: Braces, title: 'Framework-agnostic core', text: 'React components on top of a tiny store you can use from any framework.' },
 ];
 
 function Features() {
@@ -195,7 +196,7 @@ function Features() {
       {FEATURES.map((f) => (
         <article key={f.title} className="feature">
           <span className="feature-icon" aria-hidden="true">
-            {f.icon}
+            <f.icon size={20} />
           </span>
           <h3>{f.title}</h3>
           <p>{f.text}</p>
