@@ -147,9 +147,9 @@ export function NestedConfirmation() {
 /* ------------------------------------------------------------------------ */
 
 const INITIAL_MEMBERS = [
-  { name: 'Ada Lovelace', role: 'Engineering', hue: 12 },
+  { name: 'Ada Lovelace', role: 'Engineering', hue: 330 },
   { name: 'Grace Hopper', role: 'Compilers', hue: 170 },
-  { name: 'Alan Turing', role: 'Research', hue: 40 },
+  { name: 'Alan Turing', role: 'Research', hue: 215 },
   { name: 'Katherine Johnson', role: 'Trajectories', hue: 260 },
 ];
 
