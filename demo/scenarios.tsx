@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { X } from 'lucide-react';
+import { TriangleAlert, X } from 'lucide-react';
 import { Dialog, DialogClose, type DrawerPlacement, useDialogLayer, useDialogStack } from '../src';
 
 /* ------------------------------------------------------------------------ */
@@ -112,7 +112,7 @@ export function NestedConfirmation() {
           data-testid="confirm"
         >
           <div className="alert-icon" aria-hidden="true">
-            !
+            <TriangleAlert size={22} />
           </div>
           <h2 id="confirm-title">Delete “{name}”?</h2>
           <p id="confirm-desc" className="muted">
