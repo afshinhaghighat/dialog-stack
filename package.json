@@ -1,6 +1,6 @@
 {
   "name": "@afshinhaghighat/dialog-stack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nested modals and drawers for React on top of native <dialog>: one Escape closes one layer, and focus always returns to the right place.",
   "keywords": [
     "react",
