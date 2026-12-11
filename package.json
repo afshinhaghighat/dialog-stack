@@ -77,13 +77,18 @@
     "storybook:build": "storybook build -o site/storybook --quiet",
     "site:build": "rm -rf site && npm run demo:build && npm run storybook:build",
     "prepublishOnly": "npm run typecheck && npm test && npm run build",
-    "check": "npm run typecheck && npm test && npm run build && npm run smoke"
+    "check": "npm run typecheck && npm test && npm run build && npm run smoke",
+    "changeset": "changeset",
+    "version-packages": "node scripts/version.mjs",
+    "release": "node scripts/release.mjs"
   },
   "peerDependencies": {
     "react": ">=18",
     "react-dom": ">=18"
   },
   "devDependencies": {
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
     "@playwright/test": "1.63.0",
     "@storybook/react-vite": "^11.0.2",
     "@testing-library/dom": "^10.4.2",

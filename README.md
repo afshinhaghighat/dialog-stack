@@ -246,6 +246,10 @@ Set `ALL_BROWSERS=1` to also run the browser tests in Firefox and WebKit (`npx p
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md). Changes are recorded in [CHANGELOG.md](./CHANGELOG.md).
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/dialog-stack/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)

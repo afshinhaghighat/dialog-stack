@@ -28,10 +28,8 @@ npx playwright install chromium
   `npx esbuild src/index.ts --bundle --minify --format=esm --external:react --external:react-dom --external:react/jsx-runtime | gzip | wc -c`.
 - Behaviour changes need a test: unit tests in `tests/unit` for the core, Playwright tests in `tests/e2e` for anything that depends on real focus or `<dialog>` behaviour.
 - Any change to focus or dismissal rules must update `docs/focus-lifecycle.md` or `docs/dismissal-matrix.md`.
-- Add an entry under **Unreleased** in `CHANGELOG.md`.
+- Add a changeset with `npx changeset`: `patch` for fixes, docs and demo changes, `minor` for new features. Write one line for the changelog.
 
 ## Releasing (maintainers)
 
-1. Move the **Unreleased** notes into a new version section in `CHANGELOG.md`.
-2. `npm version <patch|minor|major>`
-3. `git push --follow-tags`. The `Release` workflow publishes to npm with provenance when the tag lands (needs the `NPM_TOKEN` repository secret).
+Merging to `main` keeps a **Version packages** pull request up to date; merging that pull request tags the version and publishes the GitHub Release. See [RELEASING.md](./RELEASING.md).
